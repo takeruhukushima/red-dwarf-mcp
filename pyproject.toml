@@ -1,0 +1,13 @@
+[project]
+name = "red-dwarf-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.27.1",
+    "red-dwarf[all]",
+]
+
+[tool.uv.sources]
+red-dwarf = { git = "https://github.com/polis-community/red-dwarf.git", rev = "main" }
